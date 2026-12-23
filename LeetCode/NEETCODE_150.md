@@ -40,7 +40,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Min Stack](./Java/Medium/155. Min Stack/)
 - [x] [Evaluate Reverse Polish Notation](./Java/Medium/150. Evaluate Reverse Polish Notation/)
 - [ ] Generate Parentheses
-- [x] [Daily Temperatures](./Java/Medium/Daily Temperatures/)
+- [x] [Daily Temperatures](./Java/Medium/739. Daily Temperatures/)
 - [ ] Car Fleet
 - [ ] Largest Rectangle in Histogram
 
