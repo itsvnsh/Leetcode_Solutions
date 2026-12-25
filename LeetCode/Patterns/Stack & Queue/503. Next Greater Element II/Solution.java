@@ -1,21 +1,17 @@
 class Solution {
     public int[] nextGreaterElements(int[] nums) {
         Stack<Integer> stack=new Stack<>();
-        HashMap<Integer,Integer> map=new HashMap<>();
         int [] ans=new int[nums.length];
+        int n=nums.length;
+        Arrays.fill(ans,-1);
 
-        for(int i=0;i<nums.length;i++){
-            while(!stack.isEmpty() && nums[i]>stack.peek() ){
+        for(int i=0;i<2*n;i++){
+            while(!stack.isEmpty() && nums[i%n]>nums[stack.peek()]){ // nums[i%n] this create circular array 
                 int num=stack.pop();
-                map.put(num,nums[i]);
-
+                ans[num]=nums[i%n];
             }
-            stack.push(nums[i]);
-        }
-        for(int i=0;i<nums.length;i++){
-            ans[i]=map.getOrDefault(nums[i],-1);
+            stack.push(i%n);
         }
         return ans;
-
     }
 }
