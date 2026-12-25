@@ -64,7 +64,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 ### 📂 Stack & Queue
 - [x] [Valid Parentheses](./Java/Easy/20. Valid Parentheses/)
 - [x] [Next Greater Element I](./Java/Easy/496. Next Greater Element I/)
-- [x] [Next Greater Element II](./Java/Medium/503. Next Greater Element II/)
+- [x] [Next Greater Element II](./Java/Medium/Next Greater Element II/)
 - [ ] Largest Rectangle in Histogram
 - [ ] Sliding Window Maximum
 - [x] [Min Stack](./Java/Medium/155. Min Stack/)
