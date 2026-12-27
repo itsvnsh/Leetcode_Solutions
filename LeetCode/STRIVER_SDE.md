@@ -34,7 +34,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 
 ### 📂 Linked List
 - [x] [Reverse Linked List](./Java/Easy/206. Reverse Linked List/)
-- [x] [Middle of the Linked List](./C/Easy/908. Middle of the Linked List/)
+- [x] [Middle of the Linked List](./Java/Easy/908. Middle of the Linked List/)
 - [x] [Merge Two Sorted Lists](./Java/Easy/21. Merge Two Sorted Lists/)
 - [ ] Remove Nth Node From End of List
 - [ ] Add Two Numbers

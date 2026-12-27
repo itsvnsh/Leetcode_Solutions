@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/middle-of-the-linked-list/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 Linked List, Two Pointers
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 8.4 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
