@@ -59,7 +59,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Reorder List](./Java/Medium/143. Reorder List/)
 - [x] [Remove Nth Node From End of List](./Java/Medium/19. Remove Nth Node From End of List/)
 - [ ] Copy List with Random Pointer
-- [x] [Add Two Numbers](./Java/Medium/Add Two Numbers/)
+- [x] [Add Two Numbers](./Java/Medium/2. Add Two Numbers/)
 - [x] [Linked List Cycle](./Java/Easy/141. Linked List Cycle/)
 - [ ] Find the Duplicate Number
 - [ ] LRU Cache
